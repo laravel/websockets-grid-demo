@@ -24,7 +24,7 @@
         "prettier-plugin-organize-imports": "^4.1.0",
         "prettier-plugin-tailwindcss": "^0.6.11",
         "pusher-js": "^8.4.0",
-        "typescript-eslint": "^8.23.0"
+        "typescript-eslint": "^8.75.0"
     },
     "dependencies": {
         "@inertiajs/react": "^2.2.9",
